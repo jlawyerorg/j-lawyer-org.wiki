@@ -8,7 +8,7 @@ Umsetzung der folgenden Aspekte:
 * Zeiterfassung
 * Buchhaltung
 
-**F: Was ist mit "Fremdgeld" - ist das nochmal eine eigene Kategorie?**
+`F: Was ist mit "Fremdgeld" - ist das nochmal eine eigene Kategorie?`
 
 
 # Umsetzungsreihenfolge
