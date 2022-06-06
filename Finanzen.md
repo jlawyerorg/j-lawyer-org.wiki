@@ -3,12 +3,13 @@
 Umsetzung der folgenden Aspekte:
 
 * Grundlagen
+* API
 * Aktenkonto
 * Forderungskonto
 * Zeiterfassung
 * Buchhaltung
 
-`F: Was ist mit "Fremdgeld" - ist das nochmal eine eigene Kategorie?`
+`F: Was ist mit "Fremdgeld" - ist das nochmal eine eigene Kategorie? Vermutung: wird im Aktenkonto abgebildet.`
 
 
 # Umsetzungsreihenfolge
@@ -25,11 +26,14 @@ noch nicht definiert
 * Zugriff auf Rechnungsnummernkreise regeln (bspw. in Bürogemeinschaften jeder Jurist für sich, Sekretariat für alle)
 * Jeder Rechnungsnummernkreis erhält einen eigenen Platzhalter (Übergangslösung, wenn eine Rechnung noch ein Dokument ist). Mittelfristig: Rechnungen sind als Objekt mit Positionen in der Datenbank hinterlegt, daraus wird dann eine Rechnung generiert. Status (bezahlt etc.) wiederum direkt am Rechnungsobjekt.
 * Suchen von Rechnungen nach Status und Fälligkeitsdatum
-* Auswertungen (aktenübergreifend): tbd
+* Auswertungen (aktenübergreifend): tbd - bspw. alle Akten mit offenen Rechnungen
 * Auswertungen (in der Akte): tbd - bspw. einfaches Tortendiagramm o.ä.?
+* Auswertungen (in der Adresse): tbd - Übersicht der Rechnung mit Status und Navigation zur Akte / einer Rechnung in einer Akte
 * Erstellen von Rechnungen aus erfassten Positionen ("Lieferanten" von Positionen können bspw. Zeiterfassung sein, oder RVG-Berechnungsplugins, oder manuelle Eingaben, ...)
 * Rechnungspositionen haben individuellen Steuersatz - auch nachträglich änderbar (also liefert bspw. die Zeiterfassung Positionen, deren Steuersatz man dann noch ändern kann, solange die Rechnung nicht verschickt ist)
-* Rechnungsobjekt hat direkte Referenz auf Adressbucheintrag (oder besser auf den Beteiligteneintrag der Adresse in einer Akte), Rechnungsdatum, Leistungszeitraum, Rechnungsnummer, Mahnstufe, ...?
+* Rechnungsobjekt hat direkte Referenz auf Adressbucheintrag (oder besser auf den Beteiligteneintrag der Adresse in einer Akte), Rechnungsdatum, Leistungszeitraum, Rechnungsnummer, Mahnstufe, Zahlungsziel, ...?
+* Leistungszeitraum dynamisch aus den Datumsangaben der abzurechnenden Positionen ermitteln
+* unklar: Import von CSV-Daten aus dem Onlinebanking (gibt es ein Standardformat?), Unterstützung bei der Zuordnung von Zahlungen zu Akten / Rechnungen.
 
 `F: von wo können Positionen für eine Rechnung stammen? `
 
@@ -39,22 +43,37 @@ noch nicht definiert
 
 `F: welche weiteren Attribute benötigt ein Rechnungsobjekt?`
 
+`F: Müssen aktenübergreifende Rechnungen unterstützt werden?`
+
+### API: Grundlagen
+
+tbd
+
 ## Aktenkonto
 
 Das Aktenkonto dient zu Erfassung der Einnahmen und Ausgaben in der jeweiligen Akten. Zu unterscheiden sind Honoraransprüche auf Grund von Kostennoten, Auslage bzw. deren Erstattung und der Ein- und Ausgang von Fremdgeld zur jeweiligen Akten. Nur wenn die Spalten Honorer, Auslagen und Fremdgeld am Schluss "0" ist, sollte es möglich sein, die Akte abzulegen.
 
 ### Funktionsumfang: Aktenkonto
 
+`F: Vorschussrechnung, Teilrechnung, Rechnung - wie handhaben? `
 
 `F: Muss es hier Prüfungen bei Aktenablage geben? `
 
+### API: Aktenkonto
+
+tbd
+
 ## Forderungskonto
 
-Das Forderungskonto hat mit der Buchhaltung im engeren Sinne nichts zu tun. Hier werden die Forderungen des Mandanten gegen den Gegner erfasst und berechnet. Dabei sind neben der Hauptforderungen auch die Nebenforderungen (Rechtsanwaltskosten, Vollstreckungskosten, Auslagen und Zinsen) zu berücksichtigen. Dabei muss jedenfalls der Basiszinssatz der letzten 10 Jahre und der aktuelle Berücksichtigung finden. Auch sind die gesetzlichen Zinssätze zu berücksichtigen. Außerdem muss es einstellbare Vorgaben für die nicht bestimmte Zahlungen auf die Forderung geben.
+Das Forderungskonto hat mit der Buchhaltung im engeren Sinne nichts zu tun. Hier werden die Forderungen des Mandanten gegen den Gegner oder Dritte erfasst und berechnet. Dabei sind neben der Hauptforderungen auch die Nebenforderungen (Rechtsanwaltskosten, Vollstreckungskosten, Auslagen und Zinsen) zu berücksichtigen. Dabei muss jedenfalls der Basiszinssatz der letzten 10 Jahre und der aktuelle Berücksichtigung finden. Auch sind die gesetzlichen Zinssätze zu berücksichtigen. Außerdem muss es einstellbare Vorgaben für die nicht bestimmte Zahlungen auf die Forderung geben.
 
 ### Funktionsumfang: Forderungskonto
 
 `F: Muss es hier Prüfungen bei Aktenablage geben? `
+
+### API: Forderungskonto
+
+tbd
 
 ## Zeiterfassung
 
@@ -62,9 +81,12 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 
 ### Funktionsumfang: Zeiterfassung
 
-* Konfigurieren von Positionen mit Einzelpreis, bspw. "Beratungsstunde Senior" mit Einzelpreis 200 EUR, oder auch "Kopie s/w 0,30 EUR"
+* Konfigurieren von Positionenvorlagen mit Einzelpreis, bspw. "Beratungsstunde Senior" mit Einzelpreis 200 EUR, oder auch "Kopie s/w 0,30 EUR"
 * liefert Positionen für die Rechnungserstellung
+* Positionenvorlage: Kategorie, Beschreibung, Einzelpreis, Menge, "bei Abrechnung ignorieren", "pauschal" ja/nein (wenn ja, dann bei Eingabe keine Menge abfragen)
 * Standardposition für einen MA, oder einen MA in einer Akte? Würde einfachen Klick auf Stoppuhr ermöglichen. Alternativ: nach Stoppen der Zeit die Position auswählen lassen.
+* Positionen: Datum & Zeit von, Datum & Zeit bis, MA-Kürzel, ...
+* Auswertungen: tbd - bspw. Anzeige pro Mitarbeiter
 
 `F: Sind die Positionen ggf. über die Einstellungen zum Aktenkonto zu definieren? `
 
@@ -73,6 +95,18 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 `F: Müssen innerhalb einer Akte verschiedene "Projekte" unterschieden werden? Bspw. wenn es zwei oder mehrere Beauftragungen mit bestimmtem Kontingent gibt `
 
 `F: Muss es hier Prüfungen bei Aktenablage geben? `
+
+`F: Welche Attribute an einer Position? `
+
+`F: Welche Attribute an einem Projekt/einer Akte? `
+
+`F: Ist ein "Rundungsverhalten" unbedingt notwendig (bspw. auf volle 5min runden, auf volle 15min runden, ...)? `
+
+`F: Müssen zwei Modi unterstützt werden? (1) Sammeln der anfallenden Kosten und spätere Abrechnung und (2) Honorarvereinbarung / fixen Leistungsumfang, bei Buchung dann "überwachen" ob das Kontingent ausgeschöpft ist? `
+
+### API: Zeiterfassung
+
+tbd
 
 ## Buchhaltung
 
@@ -86,7 +120,10 @@ Das Aktenkonto selbst wäre bei dieser Lösung lediglich ein Auszug aus der Kanz
 ### Funktionsumfang: Buchhaltung
 
 * Implementierung einer abstrakten Schnittstelle, die für verschiedene externe Lösung implementiert werden kann (über eine Art Pluginsystem)
-* Kandidaten: Lexoffice, Willuhn, ...
+* Kandidaten: Lexoffice, Willuhn, Billomat, Sevdesk, Collmex, jes-eur.de, Fakturama, GnuCash ...
 
 `F: Muss es hier Prüfungen bei Aktenablage geben? `
 
+### API: Buchhaltung
+
+tbd
