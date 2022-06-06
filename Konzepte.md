@@ -1,2 +1,0 @@
-Arbeitspakete, die Konzeptarbeit benötigen:
-
