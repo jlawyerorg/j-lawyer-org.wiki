@@ -28,9 +28,16 @@ noch nicht definiert
 * Auswertungen (aktenübergreifend): tbd
 * Auswertungen (in der Akte): tbd - bspw. einfaches Tortendiagramm o.ä.?
 * Erstellen von Rechnungen aus erfassten Positionen ("Lieferanten" von Positionen können bspw. Zeiterfassung sein, oder RVG-Berechnungsplugins, oder manuelle Eingaben, ...)
+* Rechnungspositionen haben individuellen Steuersatz - auch nachträglich änderbar (also liefert bspw. die Zeiterfassung Positionen, deren Steuersatz man dann noch ändern kann, solange die Rechnung nicht verschickt ist)
+* Rechnungsobjekt hat direkte Referenz auf Adressbucheintrag (oder besser auf den Beteiligteneintrag der Adresse in einer Akte), Rechnungsdatum, Leistungszeitraum, Rechnungsnummer, Mahnstufe, ...?
 
 `F: von wo können Positionen für eine Rechnung stammen? `
+
 `F: welche Auswertungen sind grundlegend wichtig?`
+
+`F: Mahnstufe - nur ein bestimmter Status der Rechnung? Und gibt es dafür Quasi-Standards?`
+
+`F: welche weiteren Attribute benötigt ein Rechnungsobjekt?`
 
 ## Aktenkonto
 
