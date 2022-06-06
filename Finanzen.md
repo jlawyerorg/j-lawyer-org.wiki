@@ -59,8 +59,11 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 * Standardposition für einen MA, oder einen MA in einer Akte? Würde einfachen Klick auf Stoppuhr ermöglichen. Alternativ: nach Stoppen der Zeit die Position auswählen lassen.
 
 `F: Sind die Positionen ggf. über die Einstellungen zum Aktenkonto zu definieren? `
+
 `F: Ist eine Kategorisierung der Positionen notwendig? `
+
 `F: Müssen innerhalb einer Akte verschiedene "Projekte" unterschieden werden? Bspw. wenn es zwei oder mehrere Beauftragungen mit bestimmtem Kontingent gibt `
+
 `F: Muss es hier Prüfungen bei Aktenablage geben? `
 
 ## Buchhaltung
