@@ -28,8 +28,8 @@ Umsetzung der folgenden Aspekte:
 * Auswertungen (in der Akte): tbd - bspw. einfaches Tortendiagramm o.ä.?
 * Erstellen von Rechnungen aus erfassten Positionen ("Lieferanten" von Positionen können bspw. Zeiterfassung sein, oder RVG-Berechnungsplugins, oder manuelle Eingaben, ...)
 
-**F: von wo können Positionen für eine Rechnung stammen? **
-**F: welche Auswertungen sind grundlegend wichtig? **
+`F: von wo können Positionen für eine Rechnung stammen? `
+`F: welche Auswertungen sind grundlegend wichtig?`
 
 ## Aktenkonto
 
@@ -38,7 +38,7 @@ Das Aktenkonto dient zu Erfassung der Einnahmen und Ausgaben in der jeweiligen A
 ### Funktionsumfang: Aktenkonto
 
 
-**F: Muss es hier Prüfungen bei Aktenablage geben? **
+`F: Muss es hier Prüfungen bei Aktenablage geben? `
 
 ## Forderungskonto
 
@@ -46,7 +46,7 @@ Das Forderungskonto hat mit der Buchhaltung im engeren Sinne nichts zu tun. Hier
 
 ### Funktionsumfang: Forderungskonto
 
-**F: Muss es hier Prüfungen bei Aktenablage geben? **
+`F: Muss es hier Prüfungen bei Aktenablage geben? `
 
 ## Zeiterfassung
 
@@ -58,10 +58,10 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 * liefert Positionen für die Rechnungserstellung
 * Standardposition für einen MA, oder einen MA in einer Akte? Würde einfachen Klick auf Stoppuhr ermöglichen. Alternativ: nach Stoppen der Zeit die Position auswählen lassen.
 
-**F: Sind die Positionen ggf. über die Einstellungen zum Aktenkonto zu definieren? **
-**F: Ist eine Kategorisierung der Positionen notwendig? **
-**F: Müssen innerhalb einer Akte verschiedene "Projekte" unterschieden werden? Bspw. wenn es zwei oder mehrere Beauftragungen mit bestimmtem Kontingent gibt **
-**F: Muss es hier Prüfungen bei Aktenablage geben? **
+`F: Sind die Positionen ggf. über die Einstellungen zum Aktenkonto zu definieren? `
+`F: Ist eine Kategorisierung der Positionen notwendig? `
+`F: Müssen innerhalb einer Akte verschiedene "Projekte" unterschieden werden? Bspw. wenn es zwei oder mehrere Beauftragungen mit bestimmtem Kontingent gibt `
+`F: Muss es hier Prüfungen bei Aktenablage geben? `
 
 ## Buchhaltung
 
@@ -77,5 +77,5 @@ Das Aktenkonto selbst wäre bei dieser Lösung lediglich ein Auszug aus der Kanz
 * Implementierung einer abstrakten Schnittstelle, die für verschiedene externe Lösung implementiert werden kann (über eine Art Pluginsystem)
 * Kandidaten: Lexoffice, Willuhn, ...
 
-**F: Muss es hier Prüfungen bei Aktenablage geben? **
+`F: Muss es hier Prüfungen bei Aktenablage geben? `
 
