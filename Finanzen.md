@@ -29,7 +29,7 @@ noch nicht definiert
 * Auswertungen (aktenübergreifend): tbd - bspw. alle Akten mit offenen Rechnungen
 * Auswertungen (in der Akte): tbd - bspw. einfaches Tortendiagramm o.ä.?
 * Auswertungen (in der Adresse): tbd - Übersicht der Rechnung mit Status und Navigation zur Akte / einer Rechnung in einer Akte
-* Erstellen von Rechnungen aus erfassten Positionen ("Lieferanten" von Positionen können bspw. Zeiterfassung sein, oder RVG-Berechnungsplugins, oder manuelle Eingaben, ...)
+* Erstellen von Rechnungen aus erfassten Positionen ("Lieferanten" von Positionen können bspw. Zeiterfassung sein, oder RVG-Berechnungsplugins, oder manuelle Eingaben, ...) - Positionen müssen dann irgendwie "abgehakt" sein, um anzeigen zu können, dass diese bereits abgerechnet wurden
 * Rechnungspositionen haben individuellen Steuersatz - auch nachträglich änderbar (also liefert bspw. die Zeiterfassung Positionen, deren Steuersatz man dann noch ändern kann, solange die Rechnung nicht verschickt ist)
 * Rechnungsobjekt hat direkte Referenz auf Adressbucheintrag (oder besser auf den Beteiligteneintrag der Adresse in einer Akte), Rechnungsdatum, Leistungszeitraum, Rechnungsnummer, Mahnstufe, Zahlungsziel, ...?
 * Leistungszeitraum dynamisch aus den Datumsangaben der abzurechnenden Positionen ermitteln
@@ -86,7 +86,7 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 * Positionenvorlage: Kategorie, Beschreibung, Einzelpreis, Menge, "bei Abrechnung ignorieren", "pauschal" ja/nein (wenn ja, dann bei Eingabe keine Menge abfragen)
 * Standardposition für einen MA, oder einen MA in einer Akte? Würde einfachen Klick auf Stoppuhr ermöglichen. Alternativ: nach Stoppen der Zeit die Position auswählen lassen.
 * Positionen: Datum & Zeit von, Datum & Zeit bis, MA-Kürzel, ...
-* Auswertungen: tbd - bspw. Anzeige pro Mitarbeiter
+* Auswertungen: tbd - bspw. Anzeige pro Mitarbeiter, insgesamt geleistete Zeit / äquivalent in Kosten, ...
 
 `F: Sind die Positionen ggf. über die Einstellungen zum Aktenkonto zu definieren? `
 
@@ -95,6 +95,8 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 `F: Müssen innerhalb einer Akte verschiedene "Projekte" unterschieden werden? Bspw. wenn es zwei oder mehrere Beauftragungen mit bestimmtem Kontingent gibt `
 
 `F: Muss es hier Prüfungen bei Aktenablage geben? `
+
+`F: Positionen hier alle netto erfassen? (vermute ja) `
 
 `F: Welche Attribute an einer Position? `
 
