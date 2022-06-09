@@ -55,7 +55,12 @@ A: Verzugsfälle des 286 BGB (Verzug durch Fälligkeit + Mahnung, Abs. 1; Verzug
     den geltenden Steuersatz
     den Steuerbetrag.`
 
-`F: Müssen aktenübergreifende Rechnungen unterstützt werden?`
+`F: Werden unterschiedliche Rechnungstypen benötigt? bspw. RVG-Rechnungen, Stunden- und Pauschalhonorarrechnungen, Dauerrechnungen`
+
+`F: Muss es Automatismen für automatische Rechnungserstellungen geben? Eine Art wiederkehrende Rechnungslegung?`
+
+
+`F: Müssen aktenübergreifende Rechnungen unterstützt werden? A: wahrscheinlich ja, v.a. wenn es Honorarvereinbarungen gibt. Dann können u.U. mehrere Mandate des selben Mandanten für einen bestimmten Zeitraum abgerechnet werden.`
 
 ### API: Grundlagen
 
@@ -69,7 +74,7 @@ Das Aktenkonto dient zu Erfassung der Einnahmen und Ausgaben in der jeweiligen A
 
 `F: Vorschussrechnung, Teilrechnung, Rechnung - wie handhaben? `
 
-`F: Muss es hier Prüfungen bei Aktenablage geben? `
+`F: Muss es hier Prüfungen bei Aktenablage geben? A: ja, (1) prüfen ob alles abgerechnet ist, weitere?`
 
 ### API: Aktenkonto
 
@@ -81,7 +86,7 @@ Das Forderungskonto hat mit der Buchhaltung im engeren Sinne nichts zu tun. Hier
 
 ### Funktionsumfang: Forderungskonto
 
-`F: Muss es hier Prüfungen bei Aktenablage geben? `
+`F: Muss es hier Prüfungen bei Aktenablage geben? A: ja, aber noch zu definieren`
 
 ### API: Forderungskonto
 
@@ -99,24 +104,25 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 * Standardposition für einen MA, oder einen MA in einer Akte? Würde einfachen Klick auf Stoppuhr ermöglichen. Alternativ: nach Stoppen der Zeit die Position auswählen lassen.
 * Positionen: Datum & Zeit von, Datum & Zeit bis, MA-Kürzel, ...
 * Auswertungen: tbd - bspw. Anzeige pro Mitarbeiter, insgesamt geleistete Zeit / äquivalent in Kosten, Verhältnis Arbeitszeit/billable hours, geleistete Stunden/abgerechnete Stunden, ...
+* zusätzliche Stammdaten an Adresse: welcher Stundensatz gilt, welcher Abrechnungstakt vereinbart ist (bei mir regelmäßig 6min, also 0,1 h), ob bei angefangenen Zeiteinheiten abgerundet oder aufgerundet wird und ob Rabatte gelten
 
 `F: Sind die Positionen ggf. über die Einstellungen zum Aktenkonto zu definieren? `
 
-`F: Ist eine Kategorisierung der Positionen notwendig? `
+`F: Ist eine Kategorisierung der Positionen notwendig? A: wahrscheinlich ja. Voreingestellte Kategorien sind noch zu bestimmen.`
 
-`F: Müssen innerhalb einer Akte verschiedene "Projekte" unterschieden werden? Bspw. wenn es zwei oder mehrere Beauftragungen mit bestimmtem Kontingent gibt `
+`F: Müssen innerhalb einer Akte verschiedene "Projekte" unterschieden werden? Bspw. wenn es zwei oder mehrere Beauftragungen mit bestimmtem Kontingent gibt A: Tendenz: nein`
 
-`F: Muss es hier Prüfungen bei Aktenablage geben? `
+`F: Muss es hier Prüfungen bei Aktenablage geben? A: Prüfen auf offene Positionen.`
 
-`F: Positionen hier alle netto erfassen? (vermute ja) `
+`F: Positionen hier alle netto erfassen? A: ja `
 
-`F: Welche Attribute an einer Position? `
+`F: Welche Attribute an einer Position? A: Stundensatz, Zeitabschnitte für Abrechnung, auf oder abrunden für angefangene Zeitabschnitte, Rabatte fallen mir spontan ein. Eventuell automatisierter Rabatt bei Überschreitung bestimmter Dauer im Monat`
 
-`F: Welche Attribute an einem Projekt/einer Akte? `
+`F: Welche Attribute an einem Projekt/einer Akte? A: welcher Stundensatz gilt, welcher Abrechnungstakt vereinbart ist (bei mir regelmäßig 6min, also 0,1 h), ob bei angefangenen Zeiteinheiten abgerundet oder aufgerundet wird und ob Rabatte gelten (alle aus Beteiligtem übernehmen, aber überschreibbar machen)`
 
-`F: Ist ein "Rundungsverhalten" unbedingt notwendig (bspw. auf volle 5min runden, auf volle 15min runden, ...)? `
+`F: Ist ein "Rundungsverhalten" unbedingt notwendig (bspw. auf volle 5min runden, auf volle 15min runden, ...)? A: ja`
 
-`F: Müssen zwei Modi unterstützt werden? (1) Sammeln der anfallenden Kosten und spätere Abrechnung und (2) Honorarvereinbarung / fixen Leistungsumfang, bei Buchung dann "überwachen" ob das Kontingent ausgeschöpft ist? `
+`F: Müssen zwei Modi unterstützt werden? (1) Sammeln der anfallenden Kosten und spätere Abrechnung und (2) Honorarvereinbarung / fixen Leistungsumfang, bei Buchung dann "überwachen" ob das Kontingent ausgeschöpft ist? A: Tendenz: nein`
 
 ### API: Zeiterfassung
 
