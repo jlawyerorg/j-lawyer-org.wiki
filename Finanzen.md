@@ -40,21 +40,21 @@ Drittland
 Daraus folgt dann: 
 Daraus hätte ich folgenden Automatismus abgeleitet -- korrigiert mich,
 wenn ich hier falsch liege(!!!):
-(*) Ist Leistungsempfänger in Deutschland ansässig und
+(1) Ist Leistungsempfänger in Deutschland ansässig und
 Leistungserbringer nicht Kleinunternehmer => Regelsteuersatz
-(*) Ist Leistungsempfänger in Deutschland ansässig und
+(2) Ist Leistungsempfänger in Deutschland ansässig und
 Leistungserbringer Kleinunternehmer => Kein Umsastzsteuerausweis aber
 Hinweis auf Kleinunternehmerregelung
-(*) Ist Leistungsempfänger in der sonstigen EU ansässige Privatperson
+(3) Ist Leistungsempfänger in der sonstigen EU ansässige Privatperson
 und Leistungserbringer nicht Kleinunternehmer => Kein
 Umsatzsteuerausweis (aber ggf. Hinweis auf Leistungsort am Wohnsitz des
 Leistungsempfängers) vgl. § 3a (4) 1 UStG.
-(*) Ist Leistungsempfänger in der sonstigen EU ansässige Privatperson
+(4) Ist Leistungsempfänger in der sonstigen EU ansässige Privatperson
 und Leistungserbringer Kleinunternehmer => Kein Umsatzsteuerausweis
 (aber ggf. Hinweis auf Leistungsort am Wohnsitz des
 Leistungsempfängers) vgl. § 3a (4) 1 UStG und Hinweis auf
 Kleinunternehmerschaft (???)
-(*) Ist Leistungsempfänger in der sonstigen EU ansässiger Unternehmer
+(5) Ist Leistungsempfänger in der sonstigen EU ansässiger Unternehmer
 und Leistungserbringer nicht Kleinunternehmer => Kein
 Umsatzsteuerausweis
 vgl. https://www.ihk.de/hamburg/produktmarken/beratung-service/recht-und-steuern/steuerrecht/umsatzsteuer-mehrwertsteuer/umsatzsteuer-mehrwertsteuer-international/grenzueberschreitende-dienstleistungen/umsatzsteuersteuerschuldnerschaft-reverse-charge-1167658
@@ -62,17 +62,17 @@ Aber Hinweis auf Reverse Charge UND automatisches setzen der Rechnung
 auf eine (zu generierende kanzlei- bzw. rechtsanwaltsweite (für
 Bürogemeinschaft) Liste für die Zusammengefasste Meldung bei
 Quartalsende!!!!
-(*) Ist Leistungsempfänger in der sonstigen EU ansässiger Unternehmer
+(6) Ist Leistungsempfänger in der sonstigen EU ansässiger Unternehmer
 und Leistungserbringer Kleinunternehmer => Kein Umsatzsteuerausweis,
 kein Reverse Charge vgl. § 13b (5) 9 UStG, Hinweis auf die
 Kleinunternehmerregelung halte ich aber für sinnvoll.
-(*) Ist Leistungsempfänger ein im Drittland ansässiger Unternehmer ist
+(7) Ist Leistungsempfänger ein im Drittland ansässiger Unternehmer ist
 Leistungsort nicht in Deutschland, § 3a (2) 1 UStG => Kein
 Steuerausweis, Aber Hinweis auf ggf. anfallende Einfuhrumsatzsteuer im
 Drittland (Textblöcke für jeweiliges Drittland einfügen)
-(*) Ist Leistungsempfänger ein im Drittland ansässiger Privater ist
+(8) Ist Leistungsempfänger ein im Drittland ansässiger Privater ist
 Leistungsort ebenfalls nicht in Deutschland, aber auf Grund von § 3a
-(4) 1 UStG => Kein Steuerausweis, Aber Hinweis auf ggf. anfallende
+4 1 UStG => Kein Steuerausweis, Aber Hinweis auf ggf. anfallende
 Einfuhrumsatzsteuer im Drittland (Textblöcke für jeweiliges Drittland
 einfügen)
 
