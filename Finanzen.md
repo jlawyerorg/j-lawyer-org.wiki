@@ -42,7 +42,18 @@ noch nicht definiert
 `F: Mahnstufe - nur ein bestimmter Status der Rechnung? Und gibt es dafür Quasi-Standards?
 A: Verzugsfälle des 286 BGB (Verzug durch Fälligkeit + Mahnung, Abs. 1; Verzug durch Fälligkeit ohne Mahnung, Abs. 2)`
 
-`F: welche weiteren Attribute benötigt ein Rechnungsobjekt?`
+`F: welche weiteren Attribute benötigt ein Rechnungsobjekt? A: Nach §14 Abs. 2 Nr. 2 des Umsatzsteuergesetzes (UStG) muss eine Rechnung enthalten
+    den vollständigen Namen und vollständige Anschrift des Unternehmens, das die Ware geliefert oder die Leistung erbracht hat
+    den vollständigen Name und vollständige Anschrift des Unternehmens, das die Ware oder die Leistung erhalten hat
+    die vom Finanzamt erteilte Steuernummer des liefernden Unternehmens
+    die Umsatzsteuer-Identifikationsnummer, die vom Bundeszentralamt für Steuern erteilt wurde
+    das Ausstellungsdatum
+    eine eindeutige Rechnungsnummer, die einem Nummernkreis zugeordnet werden kann
+    Menge und Bezeichnung der gelieferten Waren oder Umfang und Art der erbrachten Leistung
+    den Zeitpunkt der Warenlieferung oder der Leistungserbringung
+    das Entgelt, aufgeschlüsselt nach Steuersätzen oder einzelne Steuerbefreiungen
+    den geltenden Steuersatz
+    den Steuerbetrag.`
 
 `F: Müssen aktenübergreifende Rechnungen unterstützt werden?`
 
