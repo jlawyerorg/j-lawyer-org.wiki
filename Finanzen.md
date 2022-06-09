@@ -26,7 +26,7 @@ noch nicht definiert
 * Zugriff auf Rechnungsnummernkreise regeln (bspw. in Bürogemeinschaften jeder Jurist für sich, Sekretariat für alle)
 * Jeder Rechnungsnummernkreis erhält einen eigenen Platzhalter (Übergangslösung, wenn eine Rechnung noch ein Dokument ist). Mittelfristig: Rechnungen sind als Objekt mit Positionen in der Datenbank hinterlegt, daraus wird dann eine Rechnung generiert. Status (bezahlt etc.) wiederum direkt am Rechnungsobjekt.
 * Suchen von Rechnungen nach Status und Fälligkeitsdatum
-* Auswertungen (aktenübergreifend): tbd - bspw. alle Akten mit offenen Rechnungen
+* Auswertungen (aktenübergreifend): tbd - bspw. alle Akten mit offenen Rechnungen, Kosten/Umsatz der einzelnen Anwälte, top Mandanten, top Mandate, Umsatz pro Mandant/Mandat
 * Auswertungen (in der Akte): tbd - bspw. einfaches Tortendiagramm o.ä.?
 * Auswertungen (in der Adresse): tbd - Übersicht der Rechnung mit Status und Navigation zur Akte / einer Rechnung in einer Akte
 * Erstellen von Rechnungen aus erfassten Positionen ("Lieferanten" von Positionen können bspw. Zeiterfassung sein, oder RVG-Berechnungsplugins, oder manuelle Eingaben, ...) - Positionen müssen dann irgendwie "abgehakt" sein, um anzeigen zu können, dass diese bereits abgerechnet wurden
@@ -39,7 +39,8 @@ noch nicht definiert
 
 `F: welche Auswertungen sind grundlegend wichtig?`
 
-`F: Mahnstufe - nur ein bestimmter Status der Rechnung? Und gibt es dafür Quasi-Standards?`
+`F: Mahnstufe - nur ein bestimmter Status der Rechnung? Und gibt es dafür Quasi-Standards?
+A: Verzugsfälle des 286 BGB (Verzug durch Fälligkeit + Mahnung, Abs. 1; Verzug durch Fälligkeit ohne Mahnung, Abs. 2)`
 
 `F: welche weiteren Attribute benötigt ein Rechnungsobjekt?`
 
@@ -86,7 +87,7 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 * Positionenvorlage: Kategorie, Beschreibung, Einzelpreis, Menge, "bei Abrechnung ignorieren", "pauschal" ja/nein (wenn ja, dann bei Eingabe keine Menge abfragen)
 * Standardposition für einen MA, oder einen MA in einer Akte? Würde einfachen Klick auf Stoppuhr ermöglichen. Alternativ: nach Stoppen der Zeit die Position auswählen lassen.
 * Positionen: Datum & Zeit von, Datum & Zeit bis, MA-Kürzel, ...
-* Auswertungen: tbd - bspw. Anzeige pro Mitarbeiter, insgesamt geleistete Zeit / äquivalent in Kosten, ...
+* Auswertungen: tbd - bspw. Anzeige pro Mitarbeiter, insgesamt geleistete Zeit / äquivalent in Kosten, Verhältnis Arbeitszeit/billable hours, geleistete Stunden/abgerechnete Stunden, ...
 
 `F: Sind die Positionen ggf. über die Einstellungen zum Aktenkonto zu definieren? `
 
