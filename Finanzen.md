@@ -24,7 +24,8 @@ noch nicht definiert
 
 * Möglichkeit mehrerer Rechnungsnummernkreise.
 * Zugriff auf Rechnungsnummernkreise regeln (bspw. in Bürogemeinschaften jeder Jurist für sich, Sekretariat für alle)
-* Jeder Rechnungsnummernkreis erhält einen eigenen Platzhalter (Übergangslösung, wenn eine Rechnung noch ein Dokument ist). Mittelfristig: Rechnungen sind als Objekt mit Positionen in der Datenbank hinterlegt, daraus wird dann eine Rechnung generiert. Status (bezahlt etc.) wiederum direkt am Rechnungsobjekt.
+* Jeder Rechnungsnummernkreis erhält einen eigenen Platzhalter (Übergangslösung, wenn eine Rechnung noch ein Dokument ist). Mittelfristig: Rechnungen sind als Objekt mit Positionen in der Datenbank hinterlegt, daraus wird dann eine Rechnung generiert. Status (bezahlt etc.) wiederum direkt am Rechnungsobjekt. 
+* Benötigt wird eine Einstellung pro Anwalt(?) oder besser per Rechnungskreis: Ist Leistungserbringer umsatzsteuerlicher Kleinunternehmer? ja/nein --> steuerliche Behandlung dann entsprechend anpassen.
 * Suchen von Rechnungen nach Status und Fälligkeitsdatum
 * Auswertungen (aktenübergreifend): tbd - bspw. alle Akten mit offenen Rechnungen, Kosten/Umsatz der einzelnen Anwälte, top Mandanten, top Mandate, Umsatz pro Mandant/Mandat
 * Auswertungen (in der Akte): tbd - bspw. einfaches Tortendiagramm o.ä.?
@@ -34,6 +35,46 @@ noch nicht definiert
 * Rechnungsobjekt hat direkte Referenz auf Adressbucheintrag (oder besser auf den Beteiligteneintrag der Adresse in einer Akte), Rechnungsdatum, Leistungszeitraum, Rechnungsnummer, Mahnstufe, Zahlungsziel, ...?
 * Leistungszeitraum dynamisch aus den Datumsangaben der abzurechnenden Positionen ermitteln
 * unklar: Import von CSV-Daten aus dem Onlinebanking (gibt es ein Standardformat?), Unterstützung bei der Zuordnung von Zahlungen zu Akten / Rechnungen.
+* zusätzliche Daten an Adresse: Ist Empfänger Unternehmer: ja/nein, Wo ist Leistungsempfänger ansässig?: Deutschland, sonstige EU,
+Drittland
+Daraus folgt dann: 
+Daraus hätte ich folgenden Automatismus abgeleitet -- korrigiert mich,
+wenn ich hier falsch liege(!!!):
+(*) Ist Leistungsempfänger in Deutschland ansässig und
+Leistungserbringer nicht Kleinunternehmer => Regelsteuersatz
+(*) Ist Leistungsempfänger in Deutschland ansässig und
+Leistungserbringer Kleinunternehmer => Kein Umsastzsteuerausweis aber
+Hinweis auf Kleinunternehmerregelung
+(*) Ist Leistungsempfänger in der sonstigen EU ansässige Privatperson
+und Leistungserbringer nicht Kleinunternehmer => Kein
+Umsatzsteuerausweis (aber ggf. Hinweis auf Leistungsort am Wohnsitz des
+Leistungsempfängers) vgl. § 3a (4) 1 UStG.
+(*) Ist Leistungsempfänger in der sonstigen EU ansässige Privatperson
+und Leistungserbringer Kleinunternehmer => Kein Umsatzsteuerausweis
+(aber ggf. Hinweis auf Leistungsort am Wohnsitz des
+Leistungsempfängers) vgl. § 3a (4) 1 UStG und Hinweis auf
+Kleinunternehmerschaft (???)
+(*) Ist Leistungsempfänger in der sonstigen EU ansässiger Unternehmer
+und Leistungserbringer nicht Kleinunternehmer => Kein
+Umsatzsteuerausweis
+vgl. https://www.ihk.de/hamburg/produktmarken/beratung-service/recht-und-steuern/steuerrecht/umsatzsteuer-mehrwertsteuer/umsatzsteuer-mehrwertsteuer-international/grenzueberschreitende-dienstleistungen/umsatzsteuersteuerschuldnerschaft-reverse-charge-1167658
+Aber Hinweis auf Reverse Charge UND automatisches setzen der Rechnung
+auf eine (zu generierende kanzlei- bzw. rechtsanwaltsweite (für
+Bürogemeinschaft) Liste für die Zusammengefasste Meldung bei
+Quartalsende!!!!
+(*) Ist Leistungsempfänger in der sonstigen EU ansässiger Unternehmer
+und Leistungserbringer Kleinunternehmer => Kein Umsatzsteuerausweis,
+kein Reverse Charge vgl. § 13b (5) 9 UStG, Hinweis auf die
+Kleinunternehmerregelung halte ich aber für sinnvoll.
+(*) Ist Leistungsempfänger ein im Drittland ansässiger Unternehmer ist
+Leistungsort nicht in Deutschland, § 3a (2) 1 UStG => Kein
+Steuerausweis, Aber Hinweis auf ggf. anfallende Einfuhrumsatzsteuer im
+Drittland (Textblöcke für jeweiliges Drittland einfügen)
+(*) Ist Leistungsempfänger ein im Drittland ansässiger Privater ist
+Leistungsort ebenfalls nicht in Deutschland, aber auf Grund von § 3a
+(4) 1 UStG => Kein Steuerausweis, Aber Hinweis auf ggf. anfallende
+Einfuhrumsatzsteuer im Drittland (Textblöcke für jeweiliges Drittland
+einfügen)
 
 `F: von wo können Positionen für eine Rechnung stammen? `
 
