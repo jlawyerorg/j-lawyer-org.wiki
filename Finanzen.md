@@ -162,7 +162,7 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 
 `F: Ist ein "Rundungsverhalten" unbedingt notwendig (bspw. auf volle 5min runden, auf volle 15min runden, ...)? A: ja`
 
-`F: Müssen zwei Modi unterstützt werden? (1) Sammeln der anfallenden Kosten und spätere Abrechnung und (2) Honorarvereinbarung / fixen Leistungsumfang, bei Buchung dann "überwachen" ob das Kontingent ausgeschöpft ist? A: Tendenz: nein`
+`F: Müssen zwei Modi unterstützt werden? (1) Sammeln der anfallenden Kosten und spätere Abrechnung und (2) Honorarvereinbarung / fixen Leistungsumfang, bei Buchung dann "überwachen" ob das Kontingent ausgeschöpft ist? A: Tendenz: nein, eine optionale Warnung auf Basis eines Limits wäre hilfreich`
 
 ### API: Zeiterfassung
 
