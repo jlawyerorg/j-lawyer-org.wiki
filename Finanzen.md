@@ -25,9 +25,9 @@ noch nicht definiert
 * Möglichkeit mehrerer Rechnungsnummernkreise.
 * Zugriff auf Rechnungsnummernkreise regeln (bspw. in Bürogemeinschaften jeder Jurist für sich, Sekretariat für alle)
 * Jeder Rechnungsnummernkreis erhält einen eigenen Platzhalter (Übergangslösung, wenn eine Rechnung noch ein Dokument ist). Mittelfristig: Rechnungen sind als Objekt mit Positionen in der Datenbank hinterlegt, daraus wird dann eine Rechnung generiert. Status (bezahlt etc.) wiederum direkt am Rechnungsobjekt. 
-* Benötigt wird eine Einstellung pro Anwalt(?) oder besser per Rechnungskreis: Ist Leistungserbringer umsatzsteuerlicher Kleinunternehmer? ja/nein --> steuerliche Behandlung dann entsprechend anpassen.
+* Benötigt wird eine Einstellung pro Rechnungsnummernkreis: Ist Leistungserbringer umsatzsteuerlicher Kleinunternehmer? ja/nein --> steuerliche Behandlung dann entsprechend anpassen.
 * Suchen von Rechnungen nach Status und Fälligkeitsdatum
-* Auswertungen (aktenübergreifend): tbd - bspw. alle Akten mit offenen Rechnungen, Kosten/Umsatz der einzelnen Anwälte, top Mandanten, top Mandate, Umsatz pro Mandant/Mandat
+* Auswertungen (aktenübergreifend): tbd - bspw. alle Akten mit offenen Rechnungen, Kosten/Umsatz der einzelnen Anwälte, top Mandanten, top Mandate, Umsatz pro Mandant/Mandat, Erlöse in bestimmtem Zeitraum mit Akte / Anwalt / Sachbearbeiter auf Basis der Aktenkonten zwecks Erlösverteilung - bspw. über prozentualen Schlüssel.
 * Auswertungen (in der Akte): tbd - bspw. einfaches Tortendiagramm o.ä.?
 * Auswertungen (in der Adresse): tbd - Übersicht der Rechnung mit Status und Navigation zur Akte / einer Rechnung in einer Akte
 * Erstellen von Rechnungen aus erfassten Positionen ("Lieferanten" von Positionen können bspw. Zeiterfassung sein, oder RVG-Berechnungsplugins, oder manuelle Eingaben, ...) - Positionen müssen dann irgendwie "abgehakt" sein, um anzeigen zu können, dass diese bereits abgerechnet wurden
@@ -95,7 +95,8 @@ A: Verzugsfälle des 286 BGB (Verzug durch Fälligkeit + Mahnung, Abs. 1; Verzug
     den geltenden Steuersatz
     den Steuerbetrag.`
 
-`F: Werden unterschiedliche Rechnungstypen benötigt? bspw. RVG-Rechnungen, Stunden- und Pauschalhonorarrechnungen, Dauerrechnungen`
+`F: Werden unterschiedliche Rechnungstypen benötigt? bspw. RVG-Rechnungen, Stunden- und Pauschalhonorarrechnungen, Dauerrechnungen
+A: wahrscheinlich nicht. Es gibt zwar Vorschussrechnungen, Korrekturrechnungen etc., aber letztlich sollten die alle im Aktenkonto erscheinen. Eine Beschreibung einer Rechnung im Aktenkonto wäre für die Wiedererkennung / Zuordnung hilfreich.`
 
 `F: Muss es Automatismen für automatische Rechnungserstellungen geben? Eine Art wiederkehrende Rechnungslegung?`
 
@@ -126,6 +127,9 @@ Das Forderungskonto hat mit der Buchhaltung im engeren Sinne nichts zu tun. Hier
 
 ### Funktionsumfang: Forderungskonto
 
+* Möglichkeit, wiederkehrende Forderungen zu definieren: in Miet- und Pacht-Sachen, aber auch im Arbeitsrecht muss man oft wiederkehrende Ansprüche mit unterschiedlichen, aber regelmäßigen Fälligkeiten erfassen: Miete fällig: 3. Werktag eines Monats, Verzugszinsen ab dem 4. Werktag
+Arbeitslohn entsprechend. Bei der Erfassung wäre es toll, wenn sich auch die Forderungsbezeichnung erfassen ließe (Miete <Monat> <Jahr> + Erstes Datum, Letztes Datum, Intervall) 
+
 `F: Muss es hier Prüfungen bei Aktenablage geben? A: ja, aber noch zu definieren`
 
 ### API: Forderungskonto
@@ -140,7 +144,7 @@ Erfassung von Zeiten und Auslagen, damit diese später in eine Rechnung als Posi
 
 * Konfigurieren von Positionenvorlagen mit Einzelpreis, bspw. "Beratungsstunde Senior" mit Einzelpreis 200 EUR, oder auch "Kopie s/w 0,30 EUR"
 * liefert Positionen für die Rechnungserstellung
-* Positionenvorlage: Kategorie, Beschreibung, Einzelpreis, Menge, "bei Abrechnung ignorieren", "pauschal" ja/nein (wenn ja, dann bei Eingabe keine Menge abfragen)
+* Positionenvorlage: Kategorie, Beschreibung, Einzelpreis, Menge, "bei Abrechnung ignorieren", "pauschal" ja/nein (wenn ja, dann bei Eingabe keine Menge abfragen), sowie Unterscheidung billable / non-billable (oft will man auch die non-billable hours auf der Rechnung mit aufführen)
 * Standardposition für einen MA, oder einen MA in einer Akte? Würde einfachen Klick auf Stoppuhr ermöglichen. Alternativ: nach Stoppen der Zeit die Position auswählen lassen.
 * Positionen: Datum & Zeit von, Datum & Zeit bis, MA-Kürzel, ...
 * Auswertungen: tbd - bspw. Anzeige pro Mitarbeiter, insgesamt geleistete Zeit / äquivalent in Kosten, Verhältnis Arbeitszeit/billable hours, geleistete Stunden/abgerechnete Stunden, ...
@@ -180,7 +184,7 @@ Das Aktenkonto selbst wäre bei dieser Lösung lediglich ein Auszug aus der Kanz
 ### Funktionsumfang: Buchhaltung
 
 * Implementierung einer abstrakten Schnittstelle, die für verschiedene externe Lösung implementiert werden kann (über eine Art Pluginsystem)
-* Kandidaten: Lexoffice, Willuhn, Billomat, Sevdesk, Collmex, jes-eur.de, Fakturama, GnuCash ...
+* Kandidaten: Lexoffice, Willuhn, Billomat, Sevdesk, Collmex, jes-eur.de, Fakturama, GnuCash, Starmoney ...
 
 `F: Muss es hier Prüfungen bei Aktenablage geben? `
 
