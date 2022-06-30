@@ -30,6 +30,7 @@ noch nicht definiert
 * Auswertungen (aktenübergreifend): tbd - bspw. alle Akten mit offenen Rechnungen, Kosten/Umsatz der einzelnen Anwälte, top Mandanten, top Mandate, Umsatz pro Mandant/Mandat, Erlöse in bestimmtem Zeitraum mit Akte / Anwalt / Sachbearbeiter auf Basis der Aktenkonten zwecks Erlösverteilung - bspw. über prozentualen Schlüssel.
 * Auswertungen (in der Akte): tbd - bspw. einfaches Tortendiagramm o.ä.?
 * Auswertungen (in der Adresse): tbd - Übersicht der Rechnung mit Status und Navigation zur Akte / einer Rechnung in einer Akte
+* Rechnungen sind typisiert: es gibt Rechnungen, Berechnungen, Kostenanträge - jeder kann Positionen enthalten, und man kann Berechnungen und Kostenanträge in Rechnungen umwandeln. Berechnungen haben nur informativen Charakter, Kostenanträge sind Gelder die man nicht vom Mandanten sondern von Dritten haben möchte (bspw. Gericht oder Gegenseite). Unterschiede bestehen in deren Buchung in Akten- oder Forderungskonto. Berechnungen werden nirgends gebucht, ...
 * Erstellen von Rechnungen aus erfassten Positionen ("Lieferanten" von Positionen können bspw. Zeiterfassung sein, oder RVG-Berechnungsplugins, oder manuelle Eingaben, ...) - Positionen müssen dann irgendwie "abgehakt" sein, um anzeigen zu können, dass diese bereits abgerechnet wurden
 * Rechnungspositionen haben individuellen Steuersatz - auch nachträglich änderbar (also liefert bspw. die Zeiterfassung Positionen, deren Steuersatz man dann noch ändern kann, solange die Rechnung nicht verschickt ist). Dazu Daniel: "Steuerlich ist bei Aufwendungen / Auslagen relevant, wer Kostenschuldner ist. Wenn Mandant Kostenschuldner ist, werden Auslagen meiner Wissens 1:1 durchgereicht, wenn ich Kostenschuldner bin, ist – nach meiner Kenntnis – zusätzlich USt. draufzuschlagen. Bei meinem Rechnungsprogramm gibt’s deshalb Brutto- und Nettoauslagen (über ein Häkchen „USt-pflichtig“ anwählbar). Zudem lässt mein Rechnungsprogramm über ein Dropdown-Menü die Auswahl verschiedener Steuersätze zu, die man im Programm zuvor festlegen und unter ihnen einen Standard definieren kann."
 * Rechnungsobjekt hat direkte Referenz auf Adressbucheintrag (oder besser auf den Beteiligteneintrag der Adresse in einer Akte), Rechnungsdatum, Leistungszeitraum, Rechnungsnummer, Mahnstufe, Zahlungsziel, ...?
@@ -102,6 +103,8 @@ A: wahrscheinlich nicht. Es gibt zwar Vorschussrechnungen, Korrekturrechnungen e
 
 
 `F: Müssen aktenübergreifende Rechnungen unterstützt werden? A: wahrscheinlich ja, v.a. wenn es Honorarvereinbarungen gibt. Dann können u.U. mehrere Mandate des selben Mandanten für einen bestimmten Zeitraum abgerechnet werden.`
+
+`F: Was sind die Unterschiede in der Handhabung von Berechnung, Kostenantrag und Rechnung?`
 
 ### API: Grundlagen
 
