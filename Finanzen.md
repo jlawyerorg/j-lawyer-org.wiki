@@ -9,8 +9,6 @@ Umsetzung der folgenden Aspekte:
 * Zeiterfassung
 * Buchhaltung
 
-`F: Was ist mit "Fremdgeld" - ist das nochmal eine eigene Kategorie? Vermutung: wird im Aktenkonto abgebildet.`
-
 
 # Umsetzungsreihenfolge
 
