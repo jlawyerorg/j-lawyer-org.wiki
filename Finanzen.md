@@ -116,7 +116,7 @@ Das Aktenkonto dient zu Erfassung der Einnahmen und Ausgaben in der jeweiligen A
 
 `F: Vorschussrechnung, Teilrechnung, Rechnung - wie handhaben? `
 
-`F: Muss es hier Prüfungen bei Aktenablage geben? A: ja, (1) prüfen ob alles abgerechnet ist, weitere?`
+`F: Muss es hier Prüfungen bei Aktenablage geben? A: ja, (1) prüfen ob alles abgerechnet ist, weitere? (2) Schlussrechnung für diese Akte erstellen. Warnung, falls noch Gebühren / Zinsen offen mit den Optionen „Restansprüche ausbuchen“ oder Abbrechen. Nach dem Ausbuchen wird eine Rechnung erstellt, die die Ansprüche, die Zahlungen, den Verzicht und den Rest (Null) ausweist.`
 
 ### API: Aktenkonto
 
